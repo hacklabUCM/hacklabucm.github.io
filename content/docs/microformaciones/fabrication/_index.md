@@ -1,4 +1,4 @@
 +++
-title = "Fabriciación digital"
+title = "Fabricación digital"
 weight = 2
 +++
