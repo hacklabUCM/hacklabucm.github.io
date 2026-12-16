@@ -38,7 +38,10 @@ Finalmente, abrimos el archivo STL resultante en Cura (o el software de laminado
 
 ![Verificación de dimensiones en el software de impresión](Screenshot_3.jpg)  
 
-    
+
+
+
+          
 #### Unir partes desconectadas en Blender para impresión 3D
 **[Juan G. Leiva](https://www.ucm.es/directorio?id=36623) y [Ricardo Espinosa Ruiz](https://www.ucm.es/directorio?id=30024)**
 
