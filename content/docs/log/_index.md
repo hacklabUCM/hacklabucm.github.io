@@ -3,6 +3,10 @@ title = "Bitácora"
 draft = false
 weight = 6
 +++
+## 26 noviembre 2026
+![reunión de trabajo](bitacora_reunion_bn.jpg)
+Reunión de trabajo del proyecto HackLab UCM del curso 2026-27, con un equipo ampliado y un nuevo reto: poner en marcha un repositorio de microformaciones en CAD/CAM y fabricación digital.  
+
 ## Fablab * Impresión 3D con resina
 ![next](taller-junio-2025.jpg) 
 
